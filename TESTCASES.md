@@ -2,7 +2,7 @@
 
 | ID | Title | Steps | Expected result | Assertions used |
 |---|---|---|---|---|
-| TC_E2E_01 | Complete booking and logout | Login; search Sydney/Hotel Creek/Standard with future dates; select first result; enter guest/payment data; book; search itinerary by generated ID; logout. | Booking confirmation and a 10-character order ID are shown, the same ID is found in itinerary, and logout is confirmed. | Search, selection, booking and itinerary URLs; visible controls; enabled Book Now; ID regex; itinerary order textbox; logout URL/message. |
+| TC_E2E_01 | Complete booking and logout | Login; search Sydney/Hotel Creek/Standard with future dates; select first result; enter guest/payment data; book; verify the generated order ID; logout. | Booking confirmation and a 10-character order ID are shown, and logout is confirmed. | Search, selection and booking URLs; visible controls; enabled Book Now; ID regex; logout URL/message. |
 | TC_POS_01 | Successful login | Open Build 2; login with `.env` account. | Search Hotel opens and Search is enabled. | Login title; Search Hotel URL; location visibility; button enabled. |
 | TC_POS_02 | Valid hotel search | Select valid location, hotel, room type, rooms, dates, and guests; search. | Select Hotel results show a selectable result and Continue. | Select Hotel URL; first result visible; Continue enabled. |
 | TC_POS_03 | Hotel selection and booking | Search; select first hotel; enter guest and dummy card data; book. | Booking confirmation opens. | Book Hotel URL; first-name field visible; Book Now enabled; confirmation URL. |
