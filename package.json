@@ -1,0 +1,19 @@
+{
+  "name": "saad-k230874-adactin-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright POM automation for Adactin Hotel Build 2",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:e2e": "playwright test tests/e2e.spec.js",
+    "test:positive": "playwright test tests/positive.spec.js",
+    "test:negative": "playwright test tests/negative.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "dotenv": "^16.4.7"
+  }
+}

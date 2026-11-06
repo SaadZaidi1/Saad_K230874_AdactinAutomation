@@ -1,0 +1,40 @@
+{
+  "search": {
+    "location": "Sydney",
+    "hotel": "Hotel Creek",
+    "roomType": "Standard",
+    "rooms": "1",
+    "adults": "2",
+    "children": "0"
+  },
+  "booking": {
+    "address": "12 Automation Street, Sydney NSW 2000",
+    "creditCardNumber": "4111111111111111",
+    "creditCardType": "VISA",
+    "expiryMonth": "12",
+    "expiryYear": "2028",
+    "cvv": "123"
+  },
+  "invalidLogin": {
+    "username": "invalid-qa-user",
+    "password": "invalid-qa-password"
+  },
+  "invalidBooking": {
+    "firstName": "Invalid",
+    "lastName": "Card",
+    "creditCardNumber": "123"
+  },
+  "expectedErrors": {
+    "invalidLogin": "Invalid Login details or Your Password might have expired.",
+    "missingUsername": "Enter Username",
+    "missingBooking": {
+      "firstName": "Please Enter your First Name",
+      "lastName": "Please Enter you Last Name",
+      "address": "Please Enter your Address",
+      "cardNumber": "Please Enter your 16 Digit Credit Card Number",
+      "cardType": "Please Select your Credit Card Type",
+      "expiryMonth": "Please Select your Credit Card Expiry Month",
+      "cvv": "Please Enter your Credit Card CVV Number"
+    }
+  }
+}
